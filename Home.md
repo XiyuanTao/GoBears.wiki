@@ -21,7 +21,6 @@ To do：
 **Home & Kitchen / Tools & Home Improvement / Kitchen & Dining (Group B)**
 
 - Car camera
-- Security camera
 
 ### 方式1
 **Corresponding URLs (by search results) **
@@ -30,7 +29,6 @@ To do：
 - https://www.amazon.com/s?k=Body+wash&crid=A4U5UM80BRMO&sprefix=body+wash%2Caps%2C396&ref=nb_sb_noss
 - https://www.amazon.com/s?k=Lipsticks&crid=156DT8FY808PV&sprefix=lipsticks%2Caps%2C400&ref=nb_sb_noss
 - https://www.amazon.com/s?k=Car+camera&crid=1M80O16SRJBK0&sprefix=lipsticks%2Caps%2C363&ref=nb_sb_noss
-- https://www.amazon.com/s?k=Security+camera&crid=22KBIIU7EP084&sprefix=car+camera%2Caps%2C401&ref=nb_sb_noss
 
 ### 方式2
 **Corresponding URLs (by categories sorted by Amazon)** 
@@ -39,15 +37,12 @@ To do：
 - https://www.amazon.com/b?node=11056281
 - https://www.amazon.com/b?node=11059111
 - https://www.amazon.com/b?node=10980521
-- https://www.amazon.com/b?node=898400
   
-
-- https://www.amazon.com/s?k=Hair+Shampoo&i=beauty&rh=n%3A11057651&_encoding=UTF8&c=ts&qid=1642254517&ts_id=11057651&ref=sr_pg_1
-- (https://www.amazon.com/s?k=Body+Cleansers&i=beauty&rh=n%3A11056281&_encoding=UTF8&c=ts&qid=1642254548&ts_id=11056281&ref=sr_pg_1
-- https://www.amazon.com/s?k=Lipstick&i=beauty&rh=n%3A11059111&_encoding=UTF8&c=ts&qid=1642254571&ts_id=11059111&ref=sr_pg_1
-- https://www.amazon.com/s?k=Car+Video&i=car-electronics&rh=n%3A10980521&_encoding=UTF8&c=ts&qid=1642254612&ts_id=10980521&ref=sr_pg_1
-- https://www.amazon.com/s?k=Surveillance+%26+Security+Cameras&i=photo&rh=n%3A898400&_encoding=UTF8&c=ts&qid=1642254637&ts_id=898400&ref=sr_pg_1
-to see the details, go [https://docs.google.com/spreadsheets/d/1aoSy4_zLt8Vc3TR0U84W-je9JJqLyFtfu62cKf9Svp8/edit?usp=sharing](url)
+对应
+* 'https://www.amazon.com/s?k=shampoo&crid=3HRLZHDGH8FVG&sprefix=shampo%2Caps%2C669&ref=nb_sb_noss_2&page={}',
+* 'https://www.amazon.com/s?k=Body+wash&crid=A4U5UM80BRMO&sprefix=body+wash%2Caps%2C396&ref=nb_sb_noss&page={}',
+* 'https://www.amazon.com/s?k=Lipsticks&crid=156DT8FY808PV&sprefix=lipsticks%2Caps%2C400&ref=nb_sb_noss&page={}',
+* 'https://www.amazon.com/s?k=Car+camera&crid=1M80O16SRJBK0&sprefix=lipsticks%2Caps%2C363&ref=nb_sb_noss&page={}'
 
 
 ## 二. 获得商品列表信息(Group A)
